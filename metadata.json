@@ -1,0 +1,5 @@
+{
+  "name": "KMusic",
+  "description": "Um aplicativo de música estilo Spotify com recursos de IA para gerar letras e detectar acordes a partir das músicas tocadas.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,184 @@
+15:    <div className="w-[3px] bg-current rounded-full animate-[soundWave_1s_ease-in-out_infinite_alternate]" style={{ animationDelay: '0s' }}></div>
+16:    <div className="w-[3px] bg-current rounded-full animate-[soundWave_1s_ease-in-out_infinite_alternate]" style={{ animationDelay: '0.2s' }}></div>
+17:    <div className="w-[3px] bg-current rounded-full animate-[soundWave_1s_ease-in-out_infinite_alternate]" style={{ animationDelay: '0.4s' }}></div>
+18:    <div className="w-[3px] bg-current rounded-full animate-[soundWave_1s_ease-in-out_infinite_alternate]" style={{ animationDelay: '0.6s' }}></div>
+19:  </div>
+163:              </div>
+166:        </div>
+177:      </div>
+1118:        </div>
+1126:            </div>
+1128:          </div>
+1145:                </div>
+1146:              </div>
+1147:            </div>
+1149:        </div>
+1150:      </div>
+1158:        <div className="h-full bg-white group-hover:bg-[#29aae2] rounded-full transition-colors" style={{ width: `${percentage}%` }}></div>
+1159:        <div className="hidden group-hover:block absolute w-3.5 h-3.5 bg-white rounded-full shadow-xl -ml-1.75" style={{ left: `${percentage}%` }}></div>
+1161:      </div>
+1183:            </div>
+1190:          </div>
+1206:                </div>
+1208:            </div>
+1215:                </div>
+1220:                  </div>
+1222:              </div>
+1231:                    </div>
+1233:                </div>
+1235:            </div>
+1236:          </div>
+1247:              </div>
+1248:              <div className="md:hidden font-bold text-xl">KMusic</div>
+1256:              </div>
+1263:            <div className="absolute top-0 left-0 right-0 h-80 bg-gradient-to-b from-indigo-900/80 to-zinc-900 pointer-events-none opacity-60"></div>
+1279:                          <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+1280:                        </div>
+1286:                        </div>
+1287:                      </div>
+1289:                  </div>
+1295:                  </div>
+1304:                        </div>
+1307:                      </div>
+1309:                  </div>
+1314:                  </div>
+1320:                          <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+1322:                            <div className="w-1 h-3 bg-[#29aae2] rounded-full"></div>
+1323:                            <div className="w-1 h-5 bg-[#29aae2] rounded-full"></div>
+1324:                            <div className="w-1 h-2 bg-[#29aae2] rounded-full"></div>
+1325:                          </div>
+1329:                        </div>
+1332:                      </div>
+1334:                  </div>
+1335:                </div>
+1350:                  </div>
+1370:                                  <div className="w-full h-full flex items-center justify-center"><Music size={40} className="text-zinc-500" /></div>
+1372:                              </div>
+1381:                            </div>
+1382:                          </div>
+1398:                                    </div>
+1399:                                  </div>
+1412:                                    </div>
+1413:                                  </div>
+1416:                                  </div>
+1417:                                </div>
+1419:                            </div>
+1420:                          </div>
+1421:                        </div>
+1426:                        </div>
+1428:                    </div>
+1436:                            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-black/20 rotate-[25deg] shadow-lg group-hover:scale-110 transition-transform duration-300"></div>
+1437:                            <div className="absolute top-0 left-0 right-0 bottom-0 bg-gradient-to-b from-black/0 to-black/20 pointer-events-none"></div>
+1438:                          </div>
+1440:                      </div>
+1441:                    </div>
+1443:                </div>
+1464:                              </div>
+1475:                                  </div>
+1477:                                </div>
+1480:                          </div>
+1490:                          </div>
+1491:                        </div>
+1501:                        </div>
+1504:                          <div className="text-zinc-400 py-8">Sua biblioteca está vazia. Adicione músicas para começar.</div>
+1508:                              <div className="text-center">#</div>
+1509:                              <div>Título</div>
+1512:                              </div>
+1513:                              <div></div>
+1514:                            </div>
+1529:                                  </div>
+1539:                                    </div>
+1552:                                      </div>
+1553:                                    </div>
+1554:                                  </div>
+1559:                                  </div>
+1600:                                  </div>
+1601:                                </div>
+1604:                          </div>
+1609:                </div>
+1613:            </div>
+1614:          </div>
+1615:        </div>
+1616:      </div>
+1643:                        </div>
+1645:                    </div>
+1649:                    </div>
+1666:                      </div>
+1668:                  </div>
+1685:                      </div>
+1696:                  </div>
+1697:                </div>
+1708:                        </div>
+1711:                          <div ref={playerContainerRef} className="absolute inset-0 w-full h-full"></div>
+1717:                          </div>
+1718:                        </div>
+1723:                          </div>
+1732:                        </div>
+1734:                    </div>
+1742:                        </div>
+1774:                                  <div className="mb-2">{lyric.text || '♪'}</div>
+1778:                                    <div className="mb-2">{lyric.text || '♪'}</div>
+1782:                                      </div>
+1786:                              </div>
+1789:                        </div>
+1793:                    </div>
+1795:                  </div>
+1796:                </div>
+1798:              </div>
+1799:        </div>
+1805:  </div>
+1812:          </div>
+1817:            </div>
+1820:          </div>
+1830:        </div>
+1852:              </div>
+1856:              </div>
+1860:            <div className="text-zinc-500 text-sm">Nenhuma música</div>
+1862:        </div>
+1904:          </div>
+1911:          </div>
+1912:        </div>
+1943:                    </div>
+1947:                    </div>
+1948:                    <div className="w-2 h-2 bg-[#29aae2] rounded-full animate-pulse"></div>
+1949:                  </div>
+1954:                    </div>
+1958:                    </div>
+1964:                    </div>
+1968:                    </div>
+1970:                </div>
+1973:                </div>
+1974:              </div>
+1976:          </div>
+1982:          </div>
+1983:        </div>
+1987:          <div className="h-full bg-white" style={{ width: `${duration ? (progress / duration) * 100 : 0}%` }}></div>
+1988:        </div>
+2030:            </div>
+2041:            </div>
+2042:          </div>
+2058:              </div>
+2065:                </div>
+2069:              </div>
+2077:                </div>
+2078:              </div>
+2094:                </div>
+2102:              </div>
+2103:            </div>
+2125:                      </div>
+2127:                  </div>
+2139:                  </div>
+2140:                </div>
+2148:                    </div>
+2179:                            <div className="mb-2">{lyric.text || '♪'}</div>
+2183:                              <div className="mb-2">{lyric.text || '♪'}</div>
+2187:                                </div>
+2191:                        </div>
+2195:                    <div className="flex items-center justify-center h-full text-white/20 font-bold text-xl animate-pulse">Processando letra...</div>
+2197:                </div>
+2200:                <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-[#29aae2]/20 blur-[120px] rounded-full pointer-events-none"></div>
+2201:              </div>
+2202:            </div>
+2204:          </div>
+2205:        </div>
+2225:    </div>
